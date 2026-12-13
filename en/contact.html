@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Studio Gales</title>
+<meta name="description" content="Contact Studio Gales: interior styling for holiday rentals in Munich, Upper Bavaria and on Lake Garda. Email, phone and Instagram.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/kontakt.html"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/contact.html"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/contatti.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Contact | Studio Gales">
+<meta property="og:description" content="Contact Studio Gales: interior styling for holiday rentals in Munich, Upper Bavaria and on Lake Garda. Email, phone and Instagram.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="site-header" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Main menu"><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contact.html" aria-current="page">Contact</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contact.html" aria-current="page">Contact</a><div class="sprache"><a href="../kontakt.html" hreflang="de" lang="de">DE</a><a href="../en/contact.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../it/contatti.html" hreflang="it" lang="it">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Open menu"><span></span></label>
+</header>
+<main id="inhalt">
+<section class="seitenkopf wrap"><h1>Contact</h1><p>Tell me about your property. I will get back to you within two working days.</p></section>
+<section class="abschnitt wrap ohne-oben">
+  <div class="zwei oben">
+    <div class="kontakt-gross">
+      <a href="mailto:hello@studiogales.de">hello@studiogales.de</a><br>
+      <a href="tel:+4915251632744">+49 1525 1632744</a><br>
+      <a href="https://www.instagram.com/studio.gales/" rel="noopener">@studio.gales</a>
+    </div>
+    <div>
+      <span class="eyebrow">What helps me with a first assessment</span>
+      <ul class="liste"><li>Location of the property</li><li>A link to the listing or a few photos</li><li>How many rooms you would like styled</li><li>Your preferred timeframe</li></ul>
+      <p class="klein">Cezara Gales · Studio Gales<br>Munich, working in Upper Bavaria, the Allgäu, South Tyrol and on Lake Garda</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Munich · Upper Bavaria · Lake Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Footer"><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>

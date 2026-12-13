@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contatti | Studio Gales</title>
+<meta name="description" content="Contatti Studio Gales: interior styling per case vacanza a Monaco, in Alta Baviera e sul Lago di Garda. Email, telefono e Instagram.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/kontakt.html"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/contact.html"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/contatti.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Contatti | Studio Gales">
+<meta property="og:description" content="Contatti Studio Gales: interior styling per case vacanza a Monaco, in Alta Baviera e sul Lago di Garda. Email, telefono e Instagram.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body>
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<header class="site-header" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Menu principale"><a href="progetti.html">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contatti.html" aria-current="page">Contatti</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contatti.html" aria-current="page">Contatti</a><div class="sprache"><a href="../kontakt.html" hreflang="de" lang="de">DE</a><a href="../en/contact.html" hreflang="en" lang="en">EN</a><a href="../it/contatti.html" hreflang="it" lang="it" aria-current="true">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Apri il menu"><span></span></label>
+</header>
+<main id="inhalt">
+<section class="seitenkopf wrap"><h1>Contatti</h1><p>Mi racconti della Sua casa vacanza. Le rispondo entro due giorni lavorativi.</p></section>
+<section class="abschnitt wrap ohne-oben">
+  <div class="zwei oben">
+    <div class="kontakt-gross">
+      <a href="mailto:hello@studiogales.de">hello@studiogales.de</a><br>
+      <a href="tel:+4915251632744">+49 1525 1632744</a><br>
+      <a href="https://www.instagram.com/studio.gales/" rel="noopener">@studio.gales</a>
+    </div>
+    <div>
+      <span class="eyebrow">Cosa mi aiuta per una prima valutazione</span>
+      <ul class="liste"><li>Dove si trova la casa</li><li>Il link all'annuncio o qualche foto</li><li>Quante stanze desidera rinnovare</li><li>Il periodo che preferisce</li></ul>
+      <p class="klein">Cezara Gales · Studio Gales<br>Monaco, attiva in Alta Baviera, nell'Allgäu, in Alto Adige e sul Lago di Garda</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Monaco · Alta Baviera · Lago di Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Piè di pagina"><a href="progetti.html">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a href="contatti.html">Contatti</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Note legali</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>

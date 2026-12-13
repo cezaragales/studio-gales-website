@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Studio Gales</title>
+<meta name="description" content="Before and after: how Studio Gales transforms holiday rentals with a few well-chosen changes. Case study: a bedroom for around €270 in materials.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/projekte.html"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/projects.html"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/progetti.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Projects | Studio Gales">
+<meta property="og:description" content="Before and after: how Studio Gales transforms holiday rentals with a few well-chosen changes. Case study: a bedroom for around €270 in materials.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="site-header" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Main menu"><a href="projects.html" aria-current="page">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contact.html">Contact</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contact.html">Contact</a><div class="sprache"><a href="../projekte.html" hreflang="de" lang="de">DE</a><a href="../en/projects.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../it/progetti.html" hreflang="it" lang="it">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Open menu"><span></span></label>
+</header>
+<main id="inhalt">
+<section class="seitenkopf wrap"><h1>Projects</h1><p>Every project starts with what is already there. Here you can see what a few well-chosen changes can do.</p></section>
+<section class="wrap">
+  <div class="zwei">
+    <div class="foto quadrat"><span class="label">Before</span><span class="platzhalter">Before photo coming soon</span><img src="../assets/img/projekt-schlafzimmer-vorher.jpg" alt="Bedroom before" loading="lazy" onerror="this.remove()"></div>
+    <div class="foto quadrat"><span class="label">After</span><span class="platzhalter">After photo coming soon</span><img src="../assets/img/projekt-schlafzimmer-nachher.jpg" alt="Bedroom after, with light textiles, a lamp and a plant" loading="lazy" onerror="this.remove()"></div>
+  </div>
+</section>
+<section class="abschnitt wrap">
+  <div class="zwei oben">
+    <div><span class="eyebrow">Case study: bedroom</span><h2>Same bed.<br><span class="it">New feeling.</span></h2></div>
+    <div>
+      <p>A bedroom without a new bed and without tradespeople: the dark box-spring base stays and is now dressed in linen. Light textiles, airy curtains, a calm lamp and a plant turn a cluttered room into a place to arrive.</p>
+      <div class="fakten">
+        <div><b>approx. €270</b><span>materials</span></div>
+        <div><b>2–2.5 days</b><span>on site</span></div>
+        <div><b>1 hole</b><span>drilled, only for the ceiling lamp</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="abschnitt sand"><div class="wrap narrow mitte">
+  <h2>Could your property be next?</h2>
+  <p>Until February I am styling three holiday rentals as part of my pilot programme. The styling is free, you only pay for the materials.</p>
+  <a class="link" href="pilot-programme.html">To the pilot programme</a>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Munich · Upper Bavaria · Lake Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Footer"><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progetti | Studio Gales</title>
+<meta name="description" content="Prima e dopo: come Studio Gales trasforma le case vacanza con pochi interventi mirati. Caso studio: una camera da letto con circa 270 € di materiali.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/projekte.html"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/projects.html"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/progetti.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Progetti | Studio Gales">
+<meta property="og:description" content="Prima e dopo: come Studio Gales trasforma le case vacanza con pochi interventi mirati. Caso studio: una camera da letto con circa 270 € di materiali.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body>
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<header class="site-header" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Menu principale"><a href="progetti.html" aria-current="page">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contatti.html">Contatti</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contatti.html">Contatti</a><div class="sprache"><a href="../projekte.html" hreflang="de" lang="de">DE</a><a href="../en/projects.html" hreflang="en" lang="en">EN</a><a href="../it/progetti.html" hreflang="it" lang="it" aria-current="true">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Apri il menu"><span></span></label>
+</header>
+<main id="inhalt">
+<section class="seitenkopf wrap"><h1>Progetti</h1><p>Ogni progetto parte da ciò che c'è già. Qui vede cosa possono fare pochi interventi mirati.</p></section>
+<section class="wrap">
+  <div class="zwei">
+    <div class="foto quadrat"><span class="label">Prima</span><span class="platzhalter">Foto prima in arrivo</span><img src="../assets/img/projekt-schlafzimmer-vorher.jpg" alt="Camera da letto prima" loading="lazy" onerror="this.remove()"></div>
+    <div class="foto quadrat"><span class="label">Dopo</span><span class="platzhalter">Foto dopo in arrivo</span><img src="../assets/img/projekt-schlafzimmer-nachher.jpg" alt="Camera da letto dopo, con tessuti chiari, lampada e pianta" loading="lazy" onerror="this.remove()"></div>
+  </div>
+</section>
+<section class="abschnitt wrap">
+  <div class="zwei oben">
+    <div><span class="eyebrow">Caso studio: camera da letto</span><h2>Stesso letto.<br><span class="it">Nuova atmosfera.</span></h2></div>
+    <div>
+      <p>Una camera da letto senza un letto nuovo e senza artigiani: la base scura del boxspring resta e ora veste il lino. Tessuti chiari, tende leggere, una lampada discreta e una pianta trasformano una stanza affollata in un luogo in cui arrivare.</p>
+      <div class="fakten">
+        <div><b>ca. 270 €</b><span>materiali</span></div>
+        <div><b>2–2,5 giorni</b><span>realizzazione</span></div>
+        <div><b>1 foro</b><span>solo per la lampada a soffitto</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="abschnitt sand"><div class="wrap narrow mitte">
+  <h2>La Sua casa vacanza come prossimo progetto?</h2>
+  <p>Fino a febbraio curo lo styling di tre case vacanza nel mio programma pilota. Lo styling è gratuito, paga solo i materiali.</p>
+  <a class="link" href="programma-pilota.html">Al programma pilota</a>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Monaco · Alta Baviera · Lago di Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Piè di pagina"><a href="progetti.html">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a href="contatti.html">Contatti</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Note legali</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>
