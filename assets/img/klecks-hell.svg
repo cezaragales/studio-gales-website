@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true">
+  <defs>
+    <radialGradient id="p" cx="42%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#FF5AAE"/>
+      <stop offset="1" stop-color="#E5157A"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(3.0 -2.0)">
+  <!-- oranger Bogen -->
+  <path d="M26 10 C23 64 42 98 102 98" fill="none" stroke="#F25C1F" stroke-width="21"/>
+  <!-- pinker Fleck -->
+  <ellipse cx="70" cy="46" rx="16" ry="19" transform="rotate(30 70 46)" fill="url(#p)"/>
+  <!-- schwarze Spritzer -->
+  <g fill="#EDE7E0">
+    <circle cx="53" cy="66" r="4"/><circle cx="59" cy="61" r="2.3"/><circle cx="48" cy="71" r="1.8"/>
+    <circle cx="57" cy="69" r="1.4"/><circle cx="63" cy="57" r="1.1"/><circle cx="107" cy="97" r="2"/>
+    <circle cx="90" cy="26" r="1"/><circle cx="96" cy="37" r=".8"/><circle cx="84" cy="18" r=".7"/>
+  </g>
+  </g>
+</svg>
