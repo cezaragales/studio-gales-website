@@ -18,7 +18,7 @@
 <header class="site-header" id="kopf">
   <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
   <nav aria-label="Main menu"><a href="projects.html" aria-current="page">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contact.html">Contact</a></nav>
-  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contact.html">Contact</a><div class="sprache"><a href="../projekte.html" hreflang="de" lang="de">DE</a><a href="../en/projects.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../it/progetti.html" hreflang="it" lang="it">IT</a></div></div>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contact.html">Contact</a><details class="sprache"><summary aria-label="Sprache / Language">EN<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></summary><div class="sprache-liste"><a href="../projekte.html" hreflang="de" lang="de">DE</a><a href="../it/progetti.html" hreflang="it" lang="it">IT</a></div></details></div>
   <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Open menu"><span></span></label>
 </header>
 <main id="inhalt">
@@ -42,13 +42,14 @@
     </div>
   </div>
 </section>
-<section class="abschnitt sand"><div class="wrap narrow mitte">
+<section class="abschnitt dunkel"><div class="wrap narrow mitte">
   <h2>Could your property be next?</h2>
   <p>Until February I am styling three holiday rentals as part of my pilot programme. The styling is free, you only pay for the materials.</p>
   <a class="link" href="pilot-programme.html">To the pilot programme</a>
 </div></section>
 </main>
 <footer class="site-footer">
+  <img class="klecks" src="../assets/img/klecks-hell.svg" alt="" width="90" height="49">
   <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
     <p>Munich · Upper Bavaria · Lake Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
   <nav aria-label="Footer"><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy</a></nav>
@@ -58,6 +59,7 @@
   var k=document.getElementById('kopf');
   function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
   window.addEventListener('scroll',s,{passive:true});s();
+  var d=document.querySelector('.sprache');document.addEventListener('click',function(e){if(d&&!d.contains(e.target))d.removeAttribute('open')});
   var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
   if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();

@@ -18,7 +18,7 @@
 <header class="site-header" id="kopf">
   <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
   <nav aria-label="Hauptmenü"><a href="projekte.html">Projekte</a><a href="leistungen.html">Leistungen</a><a href="pilotprogramm.html">Pilotprogramm</a><a href="ueber-mich.html" aria-current="page">Über mich</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="kontakt.html">Kontakt</a></nav>
-  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="kontakt.html">Kontakt</a><div class="sprache"><a href="ueber-mich.html" hreflang="de" lang="de" aria-current="true">DE</a><a href="en/about.html" hreflang="en" lang="en">EN</a><a href="it/chi-sono.html" hreflang="it" lang="it">IT</a></div></div>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="kontakt.html">Kontakt</a><details class="sprache"><summary aria-label="Sprache / Language">DE<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></summary><div class="sprache-liste"><a href="en/about.html" hreflang="en" lang="en">EN</a><a href="it/chi-sono.html" hreflang="it" lang="it">IT</a></div></details></div>
   <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Menü öffnen"><span></span></label>
 </header>
 <main id="inhalt">
@@ -35,6 +35,7 @@
 <div class="zitat wrap"><p>Weniger ist mehr<br><span class="z">Z</span>uhause.</p></div>
 </main>
 <footer class="site-footer">
+  <img class="klecks" src="assets/img/klecks-hell.svg" alt="" width="90" height="49">
   <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
     <p>München · Oberbayern · Gardasee<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
   <nav aria-label="Fußzeile"><a href="projekte.html">Projekte</a><a href="leistungen.html">Leistungen</a><a href="pilotprogramm.html">Pilotprogramm</a><a href="ueber-mich.html">Über mich</a><a href="kontakt.html">Kontakt</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
@@ -44,6 +45,7 @@
   var k=document.getElementById('kopf');
   function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
   window.addEventListener('scroll',s,{passive:true});s();
+  var d=document.querySelector('.sprache');document.addEventListener('click',function(e){if(d&&!d.contains(e.target))d.removeAttribute('open')});
   var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
   if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
