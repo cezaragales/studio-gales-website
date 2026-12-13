@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Gales | Interior Styling for Holiday Rentals</title>
+<meta name="description" content="Interior styling for holiday rentals in Munich, Upper Bavaria and on Lake Garda. Calm, warm rooms without tradespeople, on a fixed budget. Pilot programme: 3 places available.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Studio Gales | Interior Styling for Holiday Rentals">
+<meta property="og:description" content="Interior styling for holiday rentals in Munich, Upper Bavaria and on Lake Garda. Calm, warm rooms without tradespeople, on a fixed budget. Pilot programme: 3 places available.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body class="start">
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="site-header auf-bild" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Main menu"><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contact.html">Contact</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contact.html">Contact</a><div class="sprache"><a href="../index.html" hreflang="de" lang="de">DE</a><a href="../en/index.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../it/index.html" hreflang="it" lang="it">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Open menu"><span></span></label>
+</header>
+<main id="inhalt">
+<div class="hero">
+  <div class="karten">
+    <a class="karte" href="pilot-programme.html"><small>Pilot programme</small><span>3 places available until February</span></a>
+    <a class="karte" href="projects.html"><small>New project</small><span>Same bed, new feeling</span></a>
+    <a class="karte" href="contact.html"><small>Contact</small><span>Tell me about your property</span></a>
+  </div>
+</div>
+<section class="wrap intro">
+  <p class="lead">I style holiday rentals in Munich, Upper Bavaria and on Lake Garda so that guests feel at home before they even arrive. With what is already there, and without tradespeople.</p>
+  <a class="link" href="services.html">How I work</a>
+</section>
+<div class="wrap kacheln">
+  <a class="kachel" href="projects.html"><div class="bild"><img src="../assets/img/projekt-schlafzimmer-nachher.jpg" alt="Bright bedroom styled with linen and a pendant lamp" loading="lazy"></div><h3>Projects</h3><span>Before and after</span></a>
+  <a class="kachel" href="services.html"><div class="bild"><img src="../assets/img/start.jpg" alt="Calm alcove with ceramics and books" loading="lazy" style="object-position:88% center"></div><h3>Services</h3><span>Check, concept and styling, with transparent prices</span></a>
+  <a class="kachel" href="about.html"><div class="bild"><img src="../assets/img/cezara.jpg" alt="Cezara Gales" loading="lazy"></div><h3>About</h3><span>Why I think from the guest's point of view</span></a>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Munich · Upper Bavaria · Lake Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Footer"><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>

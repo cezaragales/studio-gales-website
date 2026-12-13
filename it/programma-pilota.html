@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programma pilota | Studio Gales</title>
+<meta name="description" content="Fino a febbraio curo gratuitamente lo styling di tre case vacanza, Lei paga solo i materiali. Richieda uno dei tre posti nel programma pilota.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/pilotprogramm.html"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/pilot-programme.html"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/programma-pilota.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Programma pilota | Studio Gales">
+<meta property="og:description" content="Fino a febbraio curo gratuitamente lo styling di tre case vacanza, Lei paga solo i materiali. Richieda uno dei tre posti nel programma pilota.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body>
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<header class="site-header" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Menu principale"><a href="progetti.html">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html" aria-current="page">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contatti.html">Contatti</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contatti.html">Contatti</a><div class="sprache"><a href="../pilotprogramm.html" hreflang="de" lang="de">DE</a><a href="../en/pilot-programme.html" hreflang="en" lang="en">EN</a><a href="../it/programma-pilota.html" hreflang="it" lang="it" aria-current="true">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Apri il menu"><span></span></label>
+</header>
+<main id="inhalt">
+<section class="seitenkopf wrap"><span class="eyebrow">Fino a febbraio</span><h1>Programma pilota</h1><p>Tre case vacanza, styling gratuito. Lei paga solo i materiali.</p></section>
+<section class="abschnitt sand"><div class="wrap">
+  <div class="zwei oben">
+    <div><h2>Cosa riceve</h2><ul class="liste"><li>Analisi della casa, dell'annuncio e delle recensioni</li><li>Concept con moodboard e lista acquisti</li><li>Uno o due giorni di styling sul posto</li><li><strong>Gratuito.</strong> Paga solo i materiali, con un budget concordato prima (indicativamente da 300 a 1.500 €)</li></ul></div>
+    <div><h2>Cosa Le chiedo</h2><ul class="liste"><li>Foto prima e dopo per il mio sito e Instagram</li><li>Un breve feedback in poche frasi</li><li>I Suoi dati 60 giorni prima e dopo: richieste, prenotazioni, prezzo per notte, recensioni</li><li>Una raccomandazione, se è soddisfatto</li></ul></div>
+  </div>
+</div></section>
+<section class="abschnitt wrap narrow mitte">
+  <h2>Ancora 3 posti liberi</h2>
+  <p>Le case in Alta Baviera, nell'Allgäu, in Alto Adige o sul Lago di Garda sono le più adatte. Mi scriva dove si trova la Sua casa e mi mandi il link all'annuncio.</p>
+  <a class="knopf" href="mailto:hello@studiogales.de?subject=Programma%20pilota%20Studio%20Gales">Richiedi un posto</a>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Monaco · Alta Baviera · Lago di Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Piè di pagina"><a href="progetti.html">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a href="contatti.html">Contatti</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Note legali</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>

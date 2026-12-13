@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Gales | Interior Styling per case vacanza</title>
+<meta name="description" content="Interior styling per case vacanza a Monaco, in Alta Baviera e sul Lago di Garda. Ambienti calmi e accoglienti senza artigiani, con un budget fisso. Programma pilota: 3 posti liberi.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Studio Gales | Interior Styling per case vacanza">
+<meta property="og:description" content="Interior styling per case vacanza a Monaco, in Alta Baviera e sul Lago di Garda. Ambienti calmi e accoglienti senza artigiani, con un budget fisso. Programma pilota: 3 posti liberi.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body class="start">
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<header class="site-header auf-bild" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Menu principale"><a href="progetti.html">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contatti.html">Contatti</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contatti.html">Contatti</a><div class="sprache"><a href="../index.html" hreflang="de" lang="de">DE</a><a href="../en/index.html" hreflang="en" lang="en">EN</a><a href="../it/index.html" hreflang="it" lang="it" aria-current="true">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Apri il menu"><span></span></label>
+</header>
+<main id="inhalt">
+<div class="hero">
+  <div class="karten">
+    <a class="karte" href="programma-pilota.html"><small>Programma pilota</small><span>3 posti liberi fino a febbraio</span></a>
+    <a class="karte" href="progetti.html"><small>Nuovo progetto</small><span>Stesso letto, nuova atmosfera</span></a>
+    <a class="karte" href="contatti.html"><small>Contatti</small><span>Mi racconti della Sua casa vacanza</span></a>
+  </div>
+</div>
+<section class="wrap intro">
+  <p class="lead">Curo lo styling di case vacanza a Monaco, in Alta Baviera e sul Lago di Garda, perché gli ospiti si sentano a casa già dalle foto. Con ciò che c'è già, e senza artigiani.</p>
+  <a class="link" href="servizi.html">Come lavoro</a>
+</section>
+<div class="wrap kacheln">
+  <a class="kachel" href="progetti.html"><div class="bild"><img src="../assets/img/projekt-schlafzimmer-nachher.jpg" alt="Camera da letto luminosa con lino e lampada a sospensione" loading="lazy"></div><h3>Progetti</h3><span>Prima e dopo</span></a>
+  <a class="kachel" href="servizi.html"><div class="bild"><img src="../assets/img/start.jpg" alt="Nicchia tranquilla con ceramiche e libri" loading="lazy" style="object-position:88% center"></div><h3>Servizi</h3><span>Analisi, concept e styling, con prezzi trasparenti</span></a>
+  <a class="kachel" href="chi-sono.html"><div class="bild"><img src="../assets/img/cezara.jpg" alt="Cezara Gales" loading="lazy"></div><h3>Chi sono</h3><span>Perché penso dal punto di vista dell'ospite</span></a>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Monaco · Alta Baviera · Lago di Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Piè di pagina"><a href="progetti.html">Progetti</a><a href="servizi.html">Servizi</a><a href="programma-pilota.html">Programma pilota</a><a href="chi-sono.html">Chi sono</a><a href="contatti.html">Contatti</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Note legali</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>

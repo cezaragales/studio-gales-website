@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services and prices | Studio Gales</title>
+<meta name="description" content="Check, concept and styling for holiday rentals, without tradespeople. From €690 plus materials, fixed price after the check. Also for co-hosts and property managers.">
+<link rel="alternate" hreflang="de" href="https://studiogales.de/leistungen.html"><link rel="alternate" hreflang="en" href="https://studiogales.de/en/services.html"><link rel="alternate" hreflang="it" href="https://studiogales.de/it/servizi.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/playfair-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:title" content="Services and prices | Studio Gales">
+<meta property="og:description" content="Check, concept and styling for holiday rentals, without tradespeople. From €690 plus materials, fixed price after the check. Also for co-hosts and property managers.">
+<meta property="og:image" content="https://studiogales.de/assets/img/start.jpg">
+</head>
+<body>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="site-header" id="kopf">
+  <a class="wortmarke" href="index.html"><b>Studio Gales</b><i>Interior Styling</i></a>
+  <nav aria-label="Main menu"><a href="projects.html">Projects</a><a href="services.html" aria-current="page">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a class="nur-handy" href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a class="nur-handy" href="contact.html">Contact</a></nav>
+  <div class="rechts"><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="contact.html">Contact</a><div class="sprache"><a href="../leistungen.html" hreflang="de" lang="de">DE</a><a href="../en/services.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../it/servizi.html" hreflang="it" lang="it">IT</a></div></div>
+  <input type="checkbox" id="menu" class="menu-toggle"><label for="menu" class="menu-btn" aria-label="Open menu"><span></span></label>
+</header>
+<main id="inhalt">
+<section class="seitenkopf wrap"><h1>Services</h1><p>Interior styling for holiday rentals: with your furniture, a few well-chosen additions and a fixed budget. Without tradespeople.</p></section>
+<section class="abschnitt sand"><div class="wrap">
+  <h2 class="mitte">How I work</h2>
+  <div class="schritte"><div class="schritt"><b>01</b><h3>Check</h3><p class="preis">free of charge</p><p>I look at your property, listing and reviews and show you where the greatest potential lies.</p></div><div class="schritt"><b>02</b><h3>Concept</h3><p class="preis">fixed price after the check</p><p>Mood board, shopping list with a fixed budget and a clear plan of what stays and what is added.</p></div><div class="schritt"><b>03</b><h3>Styling</h3><p class="preis">1 to 2 days on site</p><p>I put everything into place, ready for new photos and your next guests.</p></div></div>
+</div></section>
+<section class="abschnitt wrap">
+  <div class="zwei">
+    <div class="foto quadrat"><span class="platzhalter">Linen, wood, light.</span><img src="../assets/img/leistungen.jpg" alt="Details of a styled room" loading="lazy" onerror="this.remove()"></div>
+    <div>
+      <span class="eyebrow">Prices</span>
+      <h2>From €690 per property</h2>
+      <p>plus materials. You receive the exact fixed price after the check, before anything is bought. We agree on the materials budget together.</p>
+      <span class="eyebrow abstand">For co-hosts and property managers</span>
+      <p>Do you manage several properties? I develop a recognisable style for your portfolio and style properties as a package, timed around your changeover days.</p>
+    </div>
+  </div>
+</section>
+<section class="abschnitt wrap narrow faq">
+  <h2>Frequently asked questions</h2>
+  <details><summary>Do I need to buy new furniture?</summary><p>No. I work with what is already there first and add only what is needed.</p></details><details><summary>What does it cost?</summary><p>After the pilot programme, from €690 per property plus materials, fixed price after the check.</p></details><details><summary>Where do you work?</summary><p>Munich, Upper Bavaria, the Allgäu, Lake Garda and South Tyrol. In German, English or Italian.</p></details><details><summary>How long does it take?</summary><p>Usually two to three weeks from the check to the finished property, with one to two days on site.</p></details><details><summary>Is there drilling or renovation?</summary><p>No, I work without tradespeople. At most, a new lamp is hung.</p></details>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="box"><b>Studio Gales</b><i>Interior Styling</i>
+    <p>Munich · Upper Bavaria · Lake Garda<br><a href="mailto:hello@studiogales.de">hello@studiogales.de</a></p></div>
+  <nav aria-label="Footer"><a href="projects.html">Projects</a><a href="services.html">Services</a><a href="pilot-programme.html">Pilot programme</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/studio.gales/" rel="noopener">Instagram</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy</a></nav>
+</footer>
+<script>
+(function(){
+  var k=document.getElementById('kopf');
+  function s(){k.classList.toggle('gescrollt',window.scrollY>30)}
+  window.addEventListener('scroll',s,{passive:true});s();
+  var w=document.querySelector('.auf-bild .wortmarke'),h=document.querySelector('.hero');
+  if(!w||!h||window.scrollY>30||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var a=w.getBoundingClientRect(),b=h.getBoundingClientRect();
+  var dx=(b.left+b.width/2)-(a.left+a.width/2),dy=(b.top+b.height*0.4)-(a.top+a.height/2);
+  w.style.transform='translate('+dx+'px,'+dy+'px) scale(1.4)';
+  setTimeout(function(){w.classList.add('gleiten');w.style.transform='';},450);
+})();
+</script>
+</body>
+</html>
